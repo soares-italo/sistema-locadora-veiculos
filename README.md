@@ -5,7 +5,7 @@ Projeto acadêmico de Banco de Dados desenvolvido em equipe, integrando Java e P
 ## Tecnologias
 
 - Java (JDK 25, configuração original do Eclipse)
-- PostgreSQL e PL/pgSQL
+- PostgreSQL
 - JDBC (driver PostgreSQL)
 - Eclipse IDE e brModelo
 
